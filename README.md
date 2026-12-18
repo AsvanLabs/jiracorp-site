@@ -2,7 +2,7 @@
 
 JIRACORP is now **Asvan Labs**. This repo only keeps the old address working: every page on
 jiracorp.co.in sends the visitor to https://asvanlabs.com/ (meta refresh plus a canonical link, since
-GitHub Pages cannot send an HTTP 301). The company site lives in `tdb-project/asvanlabs-site`; this
+GitHub Pages cannot send an HTTP 301). The company site lives in `AsvanLabs/asvanlabs-site` (both repos in the `tdb-project` org until 2026-12-18); this
 repo's history up to 2026-11-11 is the original JIRACORP page.
 
 - `index.html` and `404.html` are the same redirect page, so any old path lands on asvanlabs.com.
@@ -11,7 +11,8 @@ repo's history up to 2026-11-11 is the original JIRACORP page.
 
 ## DNS (GoDaddy, `ns31/32.domaincontrol.com`)
 
-- `@` A: GitHub Pages `185.199.108–111.153`; `www` CNAME `tdb-project.github.io`.
+- `@` A: GitHub Pages `185.199.108–111.153`; `www` CNAME `asvanlabs.github.io` (was `tdb-project.github.io`).
+- `_github-pages-challenge-asvanlabs` TXT: GitHub Pages domain verification for the `AsvanLabs` org; keep it.
 - `tdb` A records serve The Data-Bridge landing page (separate repo); leave them alone.
 - MX and other TXT records are Google Workspace mail (`hello@jiracorp.co.in` still receives mail); leave them alone.
 
